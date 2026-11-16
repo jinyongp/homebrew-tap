@@ -1,11 +1,11 @@
-# releaseway-version: 0.45.0
-# releaseway-source-commit: b73257a5cc64bd42fe46b94d2060eed9ec595205
+# releaseway-version: 0.46.0
+# releaseway-source-commit: 516ba782d68179cbdd348020cb3cc7d1af319ac6
 class Devtools < Formula
   desc "Agent-first developer environment and task management"
   homepage "https://github.com/jinyongp/devtools"
-  url "https://github.com/jinyongp/devtools/archive/b73257a5cc64bd42fe46b94d2060eed9ec595205.tar.gz"
-  version "0.45.0"
-  sha256 "38d52e907cf1a9afe689d1c3c6ce1b105a7bb763ec9a2e731a7ac061827c068d"
+  url "https://github.com/jinyongp/devtools/archive/516ba782d68179cbdd348020cb3cc7d1af319ac6.tar.gz"
+  version "0.46.0"
+  sha256 "e162b1348b3d3a8d1d816a424e8dfd90e5cc11d1eb31421680e7aaa8c2879455"
   license "MIT"
 
   depends_on "go" => :build
@@ -38,6 +38,7 @@ class Devtools < Formula
     system bin/"devtools", "init", "--profile", "homebrew-test"
     system bin/"devtools", "var", "set", "LEVEL", "--value", "debug"
     assert_match "debug", shell_output("#{bin}/devtools var get LEVEL")
-    assert_match "package_managed", shell_output("#{bin}/devtools update 2>&1", 3)
+    assert_match "package_managed", shell_output("#{bin}/devtools update --version 0.0.1 2>&1", 3)
+    assert_match version.to_s, shell_output("#{bin}/devtools update --resume")
   end
 end
