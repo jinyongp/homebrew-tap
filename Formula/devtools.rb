@@ -1,18 +1,19 @@
-# releaseway-version: 0.50.0
-# releaseway-source-commit: 237f87813c06cd86a8ae89d1f4f6526c8ff50aff
+# releaseway-version: 0.50.1
+# releaseway-source-commit: 27b0132a9c92b558c95f603b0ff07f17ec63c3b6
 class Devtools < Formula
   desc "Agent-first developer environment and task management"
   homepage "https://github.com/jinyongp/devtools"
-  url "https://github.com/jinyongp/devtools/archive/237f87813c06cd86a8ae89d1f4f6526c8ff50aff.tar.gz"
-  version "0.50.0"
-  sha256 "7fddeb94e00b585cb9eef38347f9e6363991f6bd149f27b0cbf8af13910a2f2b"
+  url "https://github.com/jinyongp/devtools/archive/27b0132a9c92b558c95f603b0ff07f17ec63c3b6.tar.gz"
+  version "0.50.1"
+  sha256 "205f0f410476f57815ae49402ef93a6f8b803085643147eba5e334a65da086b7"
   license "MIT"
 
   depends_on "go" => :build
 
   def install
     ENV["CGO_ENABLED"] = "0"
-    ENV["GOTOOLCHAIN"] = "go#{File.read("go.mod").match(/^go (\S+)$/)[1]}"
+    go_version = File.read("go.mod").match(/^go (\S+)$/)[1]
+    ENV["GOTOOLCHAIN"] = "go#{go_version}"
     ldflags = "-s -w -X main.version=#{version} -X github.com/jinyongp/devtools/internal/cli.updateManager=homebrew"
     system "go", "build", *std_go_args(ldflags: ldflags), "./cmd/devtools"
     generate_completions_from_executable(bin/"devtools", "completion")
