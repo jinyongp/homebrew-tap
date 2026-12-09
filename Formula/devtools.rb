@@ -1,11 +1,11 @@
-# releaseway-version: 0.53.4
-# releaseway-source-commit: fdac01a90eee43ec0f6b592a3d4ffe70bc84a8bf
+# releaseway-version: 0.54.0
+# releaseway-source-commit: 5eeeb298290566ee3acf8f0a6718003a7023ad84
 class Devtools < Formula
   desc "Agent-first developer environment and task management"
   homepage "https://github.com/jinyongp/devtools"
-  url "https://github.com/jinyongp/devtools/archive/fdac01a90eee43ec0f6b592a3d4ffe70bc84a8bf.tar.gz"
-  version "0.53.4"
-  sha256 "dccde9d7a9124656ec87f9cb4b375a109edfa38c5780e7107630972f90b7c8f5"
+  url "https://github.com/jinyongp/devtools/archive/5eeeb298290566ee3acf8f0a6718003a7023ad84.tar.gz"
+  version "0.54.0"
+  sha256 "a76c3bce0839a9cb56f8430cba65489376c24b96460300870f9a657304e884ca"
   license "MIT"
 
   depends_on "go" => :build
