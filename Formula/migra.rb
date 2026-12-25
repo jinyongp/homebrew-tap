@@ -1,35 +1,35 @@
-# releaseway-version: 0.4.0
-# releaseway-source-commit: cd19c32bf3e266a97b656080bfa1e9c845ad767b
+# releaseway-version: 0.5.0
+# releaseway-source-commit: 0231856b6bb4fbb43e74b85cae48b0fc2a92fb6c
 class Migra < Formula
   desc "Plan, apply, and track database migrations"
   homepage "https://github.com/jinyongp/migra"
-  url "https://github.com/jinyongp/migra/releases/download/v0.4.0/migra-homebrew-aarch64-apple-darwin.tar.gz"
-  sha256 "f14f844afa3d04f61691b88df8b4afb2333f32aa625b5f8c5cbd6b1a5763d3ca"
+  url "https://github.com/jinyongp/migra/releases/download/v0.5.0/migra-homebrew-aarch64-apple-darwin.tar.gz"
+  sha256 "fc3c85294047413239cddd66ad079dd0672064824491197a9c65dbbe1e03819c"
   license :cannot_represent
 
   on_macos do
     on_arm do
-      url "https://github.com/jinyongp/migra/releases/download/v0.4.0/migra-homebrew-aarch64-apple-darwin.tar.gz"
-      sha256 "f14f844afa3d04f61691b88df8b4afb2333f32aa625b5f8c5cbd6b1a5763d3ca"
+      url "https://github.com/jinyongp/migra/releases/download/v0.5.0/migra-homebrew-aarch64-apple-darwin.tar.gz"
+      sha256 "fc3c85294047413239cddd66ad079dd0672064824491197a9c65dbbe1e03819c"
     end
     on_intel do
-      url "https://github.com/jinyongp/migra/releases/download/v0.4.0/migra-homebrew-x86_64-apple-darwin.tar.gz"
-      sha256 "13ceb5759c40949198722bba226f0e6092f596d0904a7b7d971151f45c291044"
+      url "https://github.com/jinyongp/migra/releases/download/v0.5.0/migra-homebrew-x86_64-apple-darwin.tar.gz"
+      sha256 "028933a384b4cb20f4288d896a0fc2773a472cce13c91906ce1243d82e85b2f4"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/jinyongp/migra/releases/download/v0.4.0/migra-homebrew-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "7381b4f95d03c679c13d4f986bb403acd8591d5cbcc0919db03e6207dad54562"
+      url "https://github.com/jinyongp/migra/releases/download/v0.5.0/migra-homebrew-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "a9be98fed0c2d34b0976be9e88805d6a3a75b8b5cd24e807264201c7ed147014"
     end
     on_intel do
-      url "https://github.com/jinyongp/migra/releases/download/v0.4.0/migra-homebrew-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "8e71eef7cdfe91f1e491cfa50959b444439735c480a36224a73fa597fd570509"
+      url "https://github.com/jinyongp/migra/releases/download/v0.5.0/migra-homebrew-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "734b14c2b55751b8c14d82711bb5db52184f2ddd1047581410a99bc13d20b4ed"
     end
   end
 
-  version "0.4.0" if version.to_s != "0.4.0"
+  version "0.5.0" if version.to_s != "0.5.0"
 
   def install
     assets = Dir["*"]
