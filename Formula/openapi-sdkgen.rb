@@ -1,11 +1,11 @@
-# releaseway-version: 1.5.0
-# releaseway-source-commit: 06f0940811378ab58873e0c301e499adbf857e16
+# releaseway-version: 1.5.1
+# releaseway-source-commit: 22a4f583204abf3337a8f7ef3c517e7b8fadecaa
 class OpenapiSdkgen < Formula
   desc "Generate application SDK source from OpenAPI documents"
   homepage "https://jinyongp.github.io/openapi-sdkgen/"
-  url "https://github.com/jinyongp/openapi-sdkgen/archive/06f0940811378ab58873e0c301e499adbf857e16.tar.gz"
-  version "1.5.0"
-  sha256 "30830345f9b1d7ff3ccfdcebfa12eb91efed4985448173124a050ede61fa0335"
+  url "https://github.com/jinyongp/openapi-sdkgen/archive/22a4f583204abf3337a8f7ef3c517e7b8fadecaa.tar.gz"
+  version "1.5.1"
+  sha256 "c2af2ff09c58710593c92858b1afda92bb9cd74356f60ff7c8476cdc3bb72d88"
   license "Apache-2.0"
   version_scheme 1
 
